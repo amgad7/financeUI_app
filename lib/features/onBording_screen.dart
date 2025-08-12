@@ -14,43 +14,45 @@ class OnBordingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Column(
-        children: [
-          Image.asset(
-            fit: BoxFit.cover,
-            AppImages.onBord,
-            width: 375.w,
-            height: 570.h,
-          ),
-          SizedBox(height: 22.h),
-          PrimaryButtonWidget(
-            onPressed: () {
-              GoRouter.of(context).pushNamed(AppRoutes.mainScreen);
-            },
-            buttonText: "Login",
-            width: 331.w,
-            height: 56.h,
-          ),
-          SizedBox(height: 15.h),
-          PrimaryOutlinedButton(
-            onPressed: () {
-              GoRouter.of(context).pushNamed(AppRoutes.login);
-
-            },
-            buttonText: "Register",
-            width: 331.w,
-            height: 56.h,
-          ),
-          SizedBox(height: 46),
-          Text(
-            "Continue as a guest",
-
-            style: AppStyles.black15BoldStyle.copyWith(
-              decoration: TextDecoration.underline,
-              color: Color(0xff202955),
+      body: SingleChildScrollView(
+        child: Column(
+          children: [
+            Image.asset(
+              fit: BoxFit.cover,
+              AppImages.onBord,
+              width: 375.w,
+              height: 570.h,
             ),
-          ),
-        ],
+            SizedBox(height: 22.h),
+            PrimaryButtonWidget(
+              onPressed: () {
+                GoRouter.of(context).pushNamed(AppRoutes.mainScreen);
+              },
+              buttonText: "Login",
+              width: 331.w,
+              height: 56.h,
+            ),
+            SizedBox(height: 15.h),
+            PrimaryOutlinedButton(
+              onPressed: () {
+                GoRouter.of(context).pushNamed(AppRoutes.login);
+        
+              },
+              buttonText: "Register",
+              width: 331.w,
+              height: 56.h,
+            ),
+            SizedBox(height: 46),
+            Text(
+              "Continue as a guest",
+        
+              style: AppStyles.black15BoldStyle.copyWith(
+                decoration: TextDecoration.underline,
+                color: Color(0xff202955),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

@@ -1,6 +1,5 @@
 class AppImages {
   static const String onBord = "assets/images/onBording.png";
-
   static const String faceBookIconSvg = "assets/icons/facebook_ic.svg";
   static const String googleIconSvg = "assets/icons/google_ic.svg";
   static const String appleBookIconSvg = "assets/icons/cib_apple.svg";

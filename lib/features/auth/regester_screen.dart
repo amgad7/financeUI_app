@@ -109,7 +109,7 @@ class _LoginScreenState extends State<RegesterScreen> {
                   CustomOrLoginWidget(),
                   SizedBox(height: 22),
                   SocialLiginIcon(),
-                  SizedBox(height: 54),
+                  SizedBox(height: 40),
                   Center(
                     child: InkWell(
                       onTap: () {

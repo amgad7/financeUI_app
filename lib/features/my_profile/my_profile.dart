@@ -14,27 +14,29 @@ class MyProfile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 24),
-      child: Column(
-        children: [
-          SizedBox(height: 16),
-          CustomTopMyCard(),
-          SizedBox(height: 39),
-          Align(
-            alignment: Alignment.center,
-            child: Container(
-              width: 100.w,
-              height: 100.w,
-              decoration: BoxDecoration(shape: BoxShape.circle),
-              child: ClipOval(
-                child: Image.asset(AppImages.profile, fit: BoxFit.fill),
+      child: SingleChildScrollView(
+        child: Column(
+          children: [
+            SizedBox(height: 16),
+            CustomTopMyCard(),
+            SizedBox(height: 39),
+            Align(
+              alignment: Alignment.center,
+              child: Container(
+                width: 100.w,
+                height: 100.w,
+                decoration: BoxDecoration(shape: BoxShape.circle),
+                child: ClipOval(
+                  child: Image.asset(AppImages.profile, fit: BoxFit.fill),
+                ),
               ),
             ),
-          ),
-          CustomMyCardField(title: "Full Name", name: "Amgad Ahmed Osman Eid"),
-          CustomMyCardField(title: "Email", name: "13239659amgad@gmail.com"),
-          CustomMyCardField(title: "Phone Number", name: "01013239659"),
-          CustomMyCardField(title: "Address", name: "Tanta, Egypt"),
-        ],
+            CustomMyCardField(title: "Full Name", name: "Amgad Ahmed Osman Eid"),
+            CustomMyCardField(title: "Email", name: "13239659amgad@gmail.com"),
+            CustomMyCardField(title: "Phone Number", name: "01013239659"),
+            CustomMyCardField(title: "Address", name: "Tanta, Egypt"),
+          ],
+        ),
       ),
     );
   }

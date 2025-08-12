@@ -10,16 +10,16 @@ class CustomOrLoginWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        SizedBox(width: 105.w, child: Divider(color: Color(0xffE8ECF4))),
-        SizedBox(width: 15),
+        SizedBox(width: 90.w, child: Divider(color: Color(0xffE8ECF4))),
+        SizedBox(width: 10),
         Text(
           "OR Login with",
           style: AppStyles.black15BoldStyle.copyWith(color: Color(0xff6A707C)),
         ),
-        SizedBox(width: 15),
+        SizedBox(width: 10),
 
         SizedBox(
-          width: 105.w,
+          width: 90.w,
           child: Divider(thickness: 1, color: Color(0xffE8ECF4)),
         ),
       ],
